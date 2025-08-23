@@ -1,9 +1,5 @@
 # 👋 ¡Hola, bienvenido a mi perfil de GitHub!
 
-<!-- Banner personalizado -->
-<div align="center">
-  <img src="https://github.com/drax3l/drax3l/blob/main/images/banner.png?raw=true" alt="Banner Alex Jeanpier - Desarrollador Web" width="100%">
-</div>
 
 Soy **estudiante de Ingeniería de Sistemas** y un apasionado por la tecnología.  
 Actualmente me desarrollo como **Programador & Desarrollador Web Junior**, con interés en seguir creciendo como profesional en el mundo del software.
@@ -29,17 +25,6 @@ Actualmente me desarrollo como **Programador & Desarrollador Web Junior**, con i
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![AI](https://img.shields.io/badge/Inteligencia_Artificial-FF6F00?style=for-the-badge)
-
----
-
-## 🎥 Demostraciones
-
-### Proyecto en Python
-![Demo Python](https://media.giphy.com/media/LMcB8XospGZO8UQq87/giphy.gif)
-
-### Proyecto Web
-[![Ver demo web](https://img.youtube.com/vi/dQw4w9WgXcQ/0.jpg)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
-
 ---
 
 ## 📊 Estadísticas de GitHub
