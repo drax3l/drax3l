@@ -1,6 +1,8 @@
 
 # 👋 ¡Hola, bienvenido a mi perfil de GitHub!
 
+https://youtu.be/Q3AWa9s7cic?si=d3GDAx_rGtQk1F1e
+
 Soy **estudiante de Ingeniería de Sistemas** y un apasionado por la tecnología.  
 Actualmente me desarrollo como **Programador & Desarrollador Web Junior**, con interés en seguir creciendo como profesional en el mundo del software.
 
